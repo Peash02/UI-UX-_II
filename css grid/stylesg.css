@@ -1,0 +1,22 @@
+.grid-container{
+    display : grid;
+    grid-template-columns:repeat(3,1fr);
+    gap : 10px
+}
+.grid-item {
+    background-color: #a680ff;
+    border: 1px solid #c9c9c9;
+    padding: 20px;
+    transition: 1s;
+    text-align: center;
+    align-content: center;
+}
+.grid-item:hover{
+    background-color: #e2c7c7;
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.404);
+}
+
+.grid-item:active{
+    transition: 0.3s;
+    background-color: aqua;
+}
